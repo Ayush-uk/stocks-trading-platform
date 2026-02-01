@@ -1,5 +1,7 @@
 import React from "react";
-function pricing() {
+import { Link } from "react-router-dom";
+
+function Pricing() {
   return (
     <div className="container ">
       <div className="row">
@@ -9,15 +11,15 @@ function pricing() {
             We pioneered the concept of discount broking and price transparency
             in India. Flat fees and no hidden charges.
           </p>
-          <a href="" style={{ textDecoration: "none" }}>
-            See pricing
-            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
-          </a>
+          <Link to="/pricing" className="text-primary" style={{ textDecoration: "none" }}>
+            See pricing{" "}
+            <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
+          </Link>
         </div>
 
         <div className="col-2"></div>
 
-        <div className="col-6" mb-5>
+        <div className="col-6 mb-5">
           <div className="row">
             <div className="col p-2 border">
               <h1 className="mb-3">₹0</h1>
@@ -38,4 +40,4 @@ function pricing() {
   );
 }
 
-export default pricing;
+export default Pricing;

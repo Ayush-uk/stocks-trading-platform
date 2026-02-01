@@ -1,10 +1,14 @@
 import React from "react";
+import { Link } from "react-router-dom";
+
 function Footer() {
   return (
     <div className="container border-top mt-5">
       <div className="row mt-5">
         <div className="col mt-2">
-          <img style={{ width: "50%" }} src="/media/logo.svg" alt="logo" />
+          <Link to="/">
+            <img style={{ width: "50%" }} src="/media/logo.svg" alt="logo" />
+          </Link>
           <p>© 2010 - 2025, Zerodha <br/> Ltd.
 
 All rights reserved.</p>
@@ -12,7 +16,7 @@ All rights reserved.</p>
         <div className="col">
           <p>Account</p>
           <br />
-          <a  href="">Open demat account</a>
+          <Link to="/signup">Open demat account</Link>
           <br />
           <a href="">Minor demat account</a> <br />
           <a href="">Commodit </a> <br />
@@ -25,9 +29,9 @@ All rights reserved.</p>
         <div className="col">
           <p>Support</p>
           <br />
-          <a href="">Contact us</a>
+          <Link to="/support">Contact us</Link>
           <br />
-          <a href="">Support portal</a>
+          <Link to="/support">Support portal</Link>
           <br />
           <a href="">How to file a complaint?</a>
           <br />
@@ -41,9 +45,9 @@ All rights reserved.</p>
         <div className="col">
           <p>Quick links</p>
           <br />
-          <a href="">Upcoming IPOs</a>
+          <Link to="/pricing">Upcoming IPOs</Link>
           <br />
-          <a href="">Brokerage charges</a>
+          <Link to="/pricing">Brokerage charges</Link>
           <br />
           <a href="">Market holidays</a>
           <br />

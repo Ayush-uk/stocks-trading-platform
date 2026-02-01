@@ -1,23 +1,22 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+
 function Openaccount() {
-    return ( 
-
-         <div className="container p-5 mb-5">
+  return (
+    <div className="container p-5 mb-5">
       <div className="row text-center">
-        
-
         <h1 className="mt-5">Open a Zerodha account</h1>
         <p>
-         Morden platform and investment ,0 for intraday , 20 for investment and F&O Trade
+          Modern platform for investments. ₹0 for equity delivery & mutual funds, ₹20 for intraday and F&O trades.
         </p>
-        <button
-          className="p-1.5 btn btn-primary fs-5"
-          style={{ height:"5%", width: "20%", margin: "0 auto" }}>
-          Sign up Now
-        </button>
+        <Link
+          to="/signup"
+          className="btn btn-primary fs-5 px-4 py-2">
+          Sign up now
+        </Link>
       </div>
     </div>
-     );
+  );
 }
 
 export default Openaccount;
